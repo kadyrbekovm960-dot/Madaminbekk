@@ -1,5 +1,6 @@
 .venv/
 venv/
-_pycache_/
+*.рус
 db.sqlite3
-.idea
+.idea/
+
